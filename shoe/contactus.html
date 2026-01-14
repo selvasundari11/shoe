@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StepUp.in</title>
+  <link rel="stylesheet" href="css/styles.css" />
+<style>
+    /* Container styling */
+.contact-section {
+    padding: 40px 20px;
+    font-family: 'Georgia', serif; /* Matching the serif font in the image */
+    max-width: 1200px;
+    margin: 0 auto;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+/* Text Section Styling */
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+    color: #1a1a1a;
+}
+
+.contact-info h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.contact-group {
+    margin-bottom: 30px;
+}
+
+.contact-group h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.contact-group p {
+    margin: 5px 0;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.contact-email {
+    margin-top: 20px;
+}
+
+.contact-email a {
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Image Section Styling */
+.contact-image {
+    flex: 1.2;
+    min-width: 300px;
+}
+
+.contact-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column; /* Stacks image below text on small screens */
+    }
+    
+    .contact-info h2 {
+        margin-bottom: 20px;
+    }
+    
+    .contact-image {
+        width: 100%;
+    }
+}
+.enquiry-section {
+    padding: 60px 20px;
+    background-color: #fff;
+    font-family: 'Georgia', serif; /* Matching the serif style in image */
+}
+
+.form-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.form-container h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #333; /* Darker border as seen in image */
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Button Styling */
+.submit-btn {
+    background-color: #334d4d; /* Dark teal color from image */
+    color: white;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 12px; /* Rounded corners */
+    font-size: 18px;
+    cursor: pointer;
+    font-family: 'Georgia', serif;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #263a3a;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+</style>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="logo-area">
+      <a href="index.html" class="logo-link">
+        <img src="images/IMG_20250530_190436_075.jpg" alt="StepUp.in" class="logo-image" />
+        <span class="brand-name">StepUp.in</span>
+      </a>
+    </div>
+    
+    <div class="search-wrapper">
+      <input type="text" placeholder="Search here" />
+    </div>
+    <nav class="top-links">
+      <a href="index.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="contactus.html">Contact Us</a>
+      <a href="login.html">Log in</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <nav class="main-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+          <li class="nav-item dropdown">
+              <a href="#" class="nav-link">Womens </a>
+              
+              <div class="dropdown-content">
+                  <div class="mega-grid">
+                      
+                      <div class="mega-col">
+                          <h4 class="col-title">Girls</h4>
+                          <ul>
+                              <li>View all</li>
+                              <li>Sandals</li>
+                              <li>Canvas</li>
+                              <li>Trainers</li>
+                              <li>Shoes</li>
+                              <li>Boots</li>
+                              <li>Wellies</li>
+                              <li>Slippers</li>
+                          </ul>
+                      </div>
+  
+                      <div class="mega-col">
+                          <h4 class="col-title">Girls Trending</h4>
+                          <ul>
+                              <li>SAVE</li>
+                              <li>New arrivals</li>
+                              <li>Character footwear</li>
+                              <li>Online exclusive</li>
+                              <li>Back to school</li>
+                          </ul>
+                      </div>
+  
+                      <div class="mega-col">
+                          <h4 class="col-title">Back to schools</h4>
+                          <ul>
+                              <li>View all</li>
+                              <li>Girls school shoes</li>
+                              <li>Boys school shoes</li>
+                          </ul>
+                      </div>
+  
+                      <div class="mega-col">
+                          <h4 class="col-title">Canvas</h4>
+                          <ul>
+                              <li>View all</li>
+                              <li>Lace Up</li>
+                              <li>Slip On</li>
+                          </ul>
+                      </div>
+  
+                      <div class="mega-col">
+                          <h4 class="col-title">Boys</h4>
+                          <ul>
+                              <li>View all</li>
+                              <li>Sandals</li>
+                              <li>Canvas</li>
+                              <li>Trainers</li>
+                              <li>Shoes</li>
+                              <li>Boots</li>
+                              <li>Wellies</li>
+                              <li>Slippers</li>
+                          </ul>
+                      </div>
+  
+                      <div class="mega-col">
+                          <h4 class="col-title">Safety Footwear</h4>
+                          <ul>
+                              <li>View all</li>
+                          </ul>
+                      </div>
+  
+                      <div class="mega-col">
+                          <h4 class="col-title">Boys Trending</h4>
+                          <ul>
+                              <li>SAVE</li>
+                              <li>New arrivals</li>
+                              <li>Character exclusive</li>
+                              <li>Online exclusive</li>
+                              <li>Back to school</li>
+                          </ul>
+                      </div>
+  
+                      <div class="mega-col">
+                          <h4 class="col-title">Slippers</h4>
+                          <ul>
+                              <li>Boys slippers</li>
+                              <li>Girls slippers</li>
+                          </ul>
+                      </div>
+  
+                  </div>
+              </div>
+          </li>
+      </ul>
+  </div>
+  <div class="nav-container">
+    <ul class="nav-menu">
+        <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Mens </a>
+            
+            <div class="dropdown-content">
+                <div class="mega-grid">
+                    
+                    <div class="mega-col">
+                        <h4 class="col-title">New Arrivals</h4>
+                        <ul>
+                            <li>View all</li>
+                        </ul>
+                    </div>
+
+                    <div class="mega-col">
+                        <h4 class="col-title">Sandals</h4>
+                        <ul>
+                            <li>View all</li>
+                            <li>Flip Flop</li>
+                            <li>Mule</li>
+                            <li>Slider</li>
+                            <li>Sport</li>
+                        </ul>
+                    </div>
+
+                    <div class="mega-col">
+                        <h4 class="col-title">Trainers</h4>
+                        <ul>
+                            <li>View all</li>
+                            <li>Easy Fasten</li>
+                        </ul>
+                    </div>
+
+                    <div class="mega-col">
+                        <h4 class="col-title">Canvas</h4>
+                        <ul>
+                            <li>View all</li>
+                            <li>Lace Up</li>
+                            <li>Slip On</li>
+                        </ul>
+                    </div>
+
+                    <div class="mega-col">
+                        <h4 class="col-title">Shoes</h4>
+                        <ul>
+                            <li>View all</li>
+                            <li>Brogue</li>
+                            <li>Casual</li>
+                            <li>Easy Fasten</li>
+                            <li>Lace up</li>
+                            <li>Leather</li>
+                            <li>Loafer</li>
+                            <li>Oxford</li>
+                        </ul>
+                    </div>
+
+                    <div class="mega-col">
+                        <h4 class="col-title">Safety Footwear</h4>
+                        <ul>
+                            <li>View all</li>
+                            <li>Boots</li>
+                            <li>Shoes</li>
+                            <li>Steel toe cap</li>
+                            <li>Trainers</li>
+                        </ul>
+                    </div>
+
+                    <div class="mega-col">
+                        <h4 class="col-title">Boots</h4>
+                        <ul>
+                            <li>View all</li>
+                            <li>Ankle</li>
+                            <li>Chelsea</li>
+                            <li>Desert</li>
+                            <li>Lace up</li>
+                            <li>Leather</li>
+                            <li>Pull on</li>
+                        </ul>
+                    </div>
+
+                    <div class="mega-col">
+                        <h4 class="col-title">Slippers</h4>
+                        <ul>
+                            <li>View all</li>
+                            <li>Full</li>
+                            <li>Moccasin</li>
+                            <li>Mule</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </li>
+    </ul>
+</div>
+    <div class="nav-container">
+      <ul class="nav-menu">
+          <li class="nav-item dropdown">
+              <a href="#" class="nav-link">Kids </a>
+              
+              <div class="dropdown-content">
+                  <div class="brand-grid">
+                      <div class="brand-col">
+                          <div class="group">
+                              <span class="letter">B</span>
+                              <ul><li>Barbie</li><li>Beckett</li><li>Bluey</li></ul>
+                          </div>
+                          <div class="group">
+                              <span class="letter">C</span>
+                              <ul><li>Comfort Plus</li><li>Comfy steps</li><li>Crocs</li><li>Cushion Walk</li></ul>
+                          </div>
+                      </div>
+  
+                      <div class="brand-col">
+                          <div class="group">
+                              <span class="letter">D</span>
+                              <ul><li>Disney frozen</li><li>Disney stitch</li><li>Divaz</li><li>Dunlop</li></ul>
+                          </div>
+                          <div class="group">
+                              <span class="letter">E</span>
+                              <ul><li>EarthWorks</li></ul>
+                          </div>
+                          <div class="group">
+                              <span class="letter">G</span>
+                              <ul><li>Gabbys Dollhouse</li></ul>
+                          </div>
+                      </div>
+  
+                      <div class="brand-col">
+                          <div class="group">
+                              <span class="letter">H</span>
+                              <ul><li>Heart</li><li>Heavenly feet</li><li>Hobos</li><li>Hush puppies</li></ul>
+                          </div>
+                          <div class="group">
+                              <span class="letter">J</span>
+                              <ul><li>Jo& Joe</li><li>JuJu</li></ul>
+                          </div>
+                      </div>
+  
+                      <div class="brand-col">
+                          <div class="group">
+                              <span class="letter">K</span>
+                              <ul><li>Kickers</li><li>Krush</li></ul>
+                          </div>
+                          <div class="group">
+                              <span class="letter">L</span>
+                              <ul><li>Lambretta</li><li>Lilley</li><li>LoL</li><li>Lotus</li><li>Lunar</li></ul>
+                          </div>
+                      </div>
+  
+                      <div class="brand-col">
+                          <div class="group">
+                              <span class="letter">M</span>
+                              <ul><li>Marco</li><li>Lozzi</li><li>Marvel</li><li>Maya</li><li>grace</li></ul>
+                          </div>
+                          <div class="group">
+                              <span class="letter">O</span>
+                              <ul><li>Original penguin</li><li>Osaga</li></ul>
+                          </div>
+                      </div>
+  
+                      <div class="brand-col">
+                          <div class="group">
+                              <span class="letter">P</span>
+                              <ul><li>Paw patrol</li><li>Pokemon</li></ul>
+                          </div>
+                          <div class="group">
+                              <span class="letter">R</span>
+                              <ul><li>Red fish</li><li>Red level</li><li>Regatta</li><li>Rieker</li><li>Rocket Dog</li></ul>
+                          </div>
+                      </div>
+  
+                      <div class="brand-col">
+                          <div class="group">
+                              <span class="letter">S</span>
+                              <ul><li>Skechers</li><li>Soft line</li><li>Softlites</li><li>Spider-man</li><li>Stone creek</li><li>Super mario</li></ul>
+                          </div>
+                      </div>
+                      
+                      <div class="brand-col">
+                          <div class="group">
+                              <span class="letter">T</span>
+                              <ul><li>Totes isotoner</li><li>Trespass</li><li>Truffle</li><li>Trux</li></ul>
+                          </div>
+                          <div class="group">
+                              <span class="letter">U</span>
+                              <ul><li>Umbro</li></ul>
+                          </div>
+                          <div class="group">
+                              <span class="letter">W</span>
+                              <ul><li>Walkright</li><li>Wednesday</li><li>Wrangler</li></ul>
+                          </div>
+                          <div class="group">
+                              <span class="letter">X</span>
+                              <ul><li>XL</li></ul>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </li>
+      </ul>
+  </div>
+  <div class="nav-container">
+    <ul class="nav-menu">
+        <li class="nav-item dropdown">
+            <a href="#" class="nav-link">Brands </a>
+            
+            <div class="dropdown-content">
+                <div class="brands-mega-grid">
+                    
+                    <div class="brands-col">
+                        <ul>
+                            <li>SAVE</li>
+                            <li>Two pairs for thousand</li>
+                            <li>Clearance Outlet</li>
+                            <li>Boots Sale</li>
+                            <li>View all offers</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </li>
+    </ul>
+</div>
+<div class="nav-container">
+  <ul class="nav-menu">
+      <li class="nav-item dropdown">
+          <a href="#" class="nav-link">Offers </a>
+          
+          <div class="dropdown-content">
+              <div class="offers-grid">
+                  
+                  <div class="offers-col">
+                      <h4 class="col-title">Current Promotions</h4>
+                      <ul>
+                          <li class="promo-highlight">SAVE</li>
+                          <li>Two pairs for thousand</li>
+                          <li>Clearance Outlet</li>
+                          <li>Boots Sale</li>
+                          <li>View all offers</li>
+                      </ul>
+                  </div>
+
+              </div>
+          </div>
+      </li>
+  </ul>
+</div>
+  </nav>
+<section class="contact-section">
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2>Contact Us</h2>
+            
+            <div class="contact-group">
+                <h3>For Online Orders</h3>
+                <p class="label">Inquiry/Complanit</p>
+                <p class="phone">9976357250</p>
+            </div>
+
+            <div class="contact-group">
+                <p class="label">Any other queries</p>
+                <p class="phone">9976357250</p>
+                <p class="phone">9976357250</p>
+                <p class="time">10 AM - 7.00 PM</p>
+            </div>
+
+            <div class="contact-email">
+                <p>Email: <a href="mailto:customercarestepup.in@gmail.com">customercarestepup.in@gmail.com</a></p>
+            </div>
+        </div>
+
+        <div class="contact-image">
+            <img src="images/shoe.png" alt="Footwear Collection">
+        </div>
+    </div>
+</section>
+<section class="enquiry-section">
+    <div class="form-container">
+        <h2>Enquiry Form</h2>
+        
+        <form>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Send</button>
+        </form>
+    </div>
+</section>
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="footer-inner">
+      <!-- Contact -->
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>We'd love to hear from you!<br>
+           Landline : XXXXXXXXXXXX<br>
+           WhatsApp : 91XXXXXXXXXX<br>
+           Email : support@gmail.com<br>
+           Address : 2/35, 9/9YYYYYYYY<br>
+           Tenkasi, Tamilnadu, India.
+        </p>
+      </div>
+  
+      <!-- Shop -->
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">New in</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Heels</a></li>
+          <li><a href="#">About us</a></li>
+        </ul>
+      </div>
+  
+      <!-- Info -->
+      <div class="footer-col">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="#">Search</a></li>
+          <li><a href="#">Return &amp; Exchange Policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+  
+      <!-- Social -->
+      <div class="footer-col">
+        <h4>Social Media</h4>
+        <div class="social-icons">
+          <a href="#" class="social-link facebook" title="Facebook" aria-label="Facebook">
+            <img src="images/facebook.png" alt="Facebook">
+          </a>
+          <a href="#" class="social-link email" title="Email" aria-label="Email">
+            <img src="images/email.jfif" alt="Email">
+          </a>
+          <a href="#" class="social-link instagram" title="Instagram" aria-label="Instagram">
+            <img src="images/instragram.jfif" alt="Instagram">
+          </a>
+          <a href="#" class="social-link linkedin" title="LinkedIn" aria-label="LinkedIn">
+            <img src="images/linkedin.png" alt="LinkedIn">
+          </a>
+        </div>
+        
+      </div>
+  
+      <!-- Newsletter -->
+      <div class="footer-col footer-newsletter">
+        <h4>Lets stay in touch !</h4>
+        <p>Sign up for exclusive offers, original stories, events and more.</p>
+        <form>
+          <label for="email" class="sr-only">Email id</label>
+          <input type="email" id="email" placeholder="Enter your email">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+  
+  
+  
+  
+  </body>
+  </html>
